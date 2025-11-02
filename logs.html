@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transaction Logs - LMS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="nav-left">
+      <img src="cu_logo.png" alt="College Logo" class="logo">
+      <h1>Library Management System</h1>
+    </div>
+    <div class="menu-icon" onclick="toggleSidebar()">☰</div>
+  </div>
+
+  <div class="sidebar" id="sidebar">
+    <ul>
+      <li onclick="window.location.href='index.html'">🏠 Home</li>
+      <li onclick="window.location.href='inventory.html'">📚 Inventory</li>
+      <li onclick="window.location.href='add_book.html'">➕ Add Book</li>
+      <li onclick="window.location.href='issue_book.html'">📖 Issue Book</li>
+      <li onclick="window.location.href='return_book.html'">🔁 Return Book</li>
+      <li class="active" onclick="window.location.href='logs.html'">🧾 Transaction Logs</li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <h2>Transaction Logs</h2>
+    <div class="search-container">
+      <input
+        type="text"
+        id="searchInput"
+        class="search-bar"
+        placeholder="Search by Student ID, Book ID, or Date"
+      />
+      <button id="searchBtn" class="search-btn">Search</button>
+    </div>
+    <div class="results-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Transaction ID</th>
+            <th>Student UID</th>
+            <th>Book ID</th>
+            <th>Action</th>
+            <th>Date</th>
+            <th>Copies</th>
+          </tr>
+        </thead>
+        <tbody id="logsTableBody">
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

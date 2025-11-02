@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Book - Library Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+    <div class="nav-left">
+      <img src="cu_logo.png" alt="College Logo" class="logo">
+      <h1>Library Management System</h1>
+    </div>
+    <div class="menu-icon" onclick="toggleSidebar()">☰</div>
+  </div>
+
+  <div class="sidebar" id="sidebar">
+    <ul>
+      <li onclick="window.location.href='index.html'">🏠 Home</li>
+      <li onclick="window.location.href='inventory.html'">📚 Inventory</li>
+      <li onclick="window.location.href='add_book.html'">➕ Add Book</li>
+      <li onclick="window.location.href='issue_book.html'">📖 Issue Book</li>
+      <li onclick="window.location.href='return_book.html'">🔁 Return Book</li>
+      <li onclick="window.location.href='logs.html'">🧾 Transaction Logs</li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <h2>Add a New Book</h2>
+    
+    <form class="form-container" onsubmit="addBookSubmit(event)">
+      <label for="isbn">ISBN</label>
+      <input type="text" name="isbn" placeholder="Enter book id" required>
+
+      <label for="title">Book Title</label>
+      <input type="text" name="title" placeholder="Enter book title" required>
+
+      <label for="author">Author</label>
+      <input type="text" name="author" placeholder="Enter author name" required>
+
+      <label for="genres">Genre</label>
+      <input type="text" name="genres" placeholder="Enter book genre" required>
+
+      <label for="copies">Copies</label>
+      <input type="number" name="copies" placeholder="Enter number of copies" required>
+
+      <button type="submit" class="search-btn">Add Book</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CU Library Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="navbar">
+    <div class="nav-left">
+      <img src="cu_logo.png" alt="College Logo" class="logo" />
+      <h1>Library Management System</h1>
+    </div>
+    <div class="menu-icon" onclick="toggleSidebar()">☰</div>
+  </div>
+
+  <div class="sidebar" id="sidebar">
+    <ul>
+      <li onclick="window.location.href='index.html'">🏠 Home</li>
+      <li onclick="window.location.href='inventory.html'">📚 Inventory</li>
+      <li onclick="window.location.href='add_book.html'">➕ Add Book</li>
+      <li onclick="window.location.href='issue_book.html'">📖 Issue Book</li>
+      <li onclick="window.location.href='return_book.html'">🔁 Return Book</li>
+      <li onclick="window.location.href='logs.html'">🧾 Logs</li>
+    </ul>
+  </div>
+
+  <main class="main-content">
+    <h2>Welcome to CU Library Portal</h2>
+
+    <form id="searchForm" class="search-container">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search books by title, genres or ISBN..."
+        class="search-bar"
+      />
+      <button type="submit" class="search-btn">Search</button>
+    </form>
+
+    <div id="result"></div>
+
+    <div class="results-table" id="resultsTable" style="display:none;">
+      <table>
+        <thead>
+          <tr>
+            <th>ISBN</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Genre</th>
+            <th>Copies</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
